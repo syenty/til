@@ -1,0 +1,14 @@
+# TIL
+
+그때그때 궁금했던 것, 새로 알게 된 것을 정리하는 개인 지식사전입니다.
+
+## 규칙
+
+- 주제별 디렉토리에 마크다운 파일 하나씩 작성
+- 파일명은 소문자 + 하이픈 (예: `local-llm/omlx-qwen-setup.md`)
+- 각 문서 상단에 한 줄 요약
+
+## 목차
+
+### Local LLM
+- [맥미니에서 oMLX로 Qwen MoE 모델 세팅하기](local-llm/omlx-qwen-setup.md)
