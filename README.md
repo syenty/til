@@ -12,3 +12,6 @@
 
 ### Local LLM
 - [맥미니에서 oMLX로 Qwen MoE 모델 세팅하기](local-llm/omlx-qwen-setup.md)
+
+### Outage
+- [2026-12-09 Apple 서비스 장애 정리](outage/apple-services-outage-2026-12.md)
