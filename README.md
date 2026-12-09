@@ -15,3 +15,6 @@
 
 ### Outage
 - [2026-12-09 Apple 서비스 장애 정리](outage/apple-services-outage-2026-12.md)
+
+### Game AI
+- [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
