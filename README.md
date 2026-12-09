@@ -21,3 +21,7 @@
 
 ### Game AI
 - [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
+
+### Security
+- [NemesIIS (CVE-2026-142748): 요청 한 번으로 터지는 IIS·ASP.NET RCE](security/nemesiis-aspnet-iis-rce.md)
+- [AI가 찾은 암호 약점과 P-256 퇴출, AI 암호 연구 제한](security/ai-cryptography-p256-restrictions.md)
