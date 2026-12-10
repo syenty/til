@@ -18,6 +18,7 @@
 
 ### AI Agent
 - [Ovis로 로컬 코딩 에이전트를 밖에서 관리하기](ai-agent/ovis-remote-agent.md)
+- [OpenAI × Mazda: Codex 위의 Astra 에이전트로 자동차 설계하기](ai-agent/openai-mazda-astra-car-design.md)
 
 ### Game AI
 - [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
@@ -25,3 +26,5 @@
 ### Security
 - [NemesIIS (CVE-2026-142748): 요청 한 번으로 터지는 IIS·ASP.NET RCE](security/nemesiis-aspnet-iis-rce.md)
 - [AI가 찾은 암호 약점과 P-256 퇴출, AI 암호 연구 제한](security/ai-cryptography-p256-restrictions.md)
+- [Exchange OWA 제로데이 (CVE-2026-145693): 메일을 열기만 해도 세션 탈취](security/exchange-owa-xss-zero-day-2026-12.md)
+- [F5 BIG-IP APM RCE와 AI Guardrails SSRF 실제 악용](security/f5-big-ip-apm-ai-guardrails-exploited-2026-12.md)
