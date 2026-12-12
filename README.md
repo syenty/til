@@ -28,6 +28,7 @@
 - [AI가 찾은 암호 약점과 P-256 퇴출, AI 암호 연구 제한](security/ai-cryptography-p256-restrictions.md)
 - [Exchange OWA 제로데이 (CVE-2026-145693): 메일을 열기만 해도 세션 탈취](security/exchange-owa-xss-zero-day-2026-12.md)
 - [F5 BIG-IP APM RCE와 AI Guardrails SSRF 실제 악용](security/f5-big-ip-apm-ai-guardrails-exploited-2026-12.md)
+- [미국 17개 주 실업수당 시스템 동시 공격 (2026-12)](security/us-state-unemployment-systems-attacks-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -37,3 +38,4 @@
 
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
+- [AI가 짠 CUDA 커널, 테스트는 통과해도 17개 중 1개는 메모리 안전하지 않다](dev-tools/ai-written-cuda-kernels-unsafe.md)
