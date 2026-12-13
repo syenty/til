@@ -29,6 +29,9 @@
 - [Exchange OWA 제로데이 (CVE-2026-145693): 메일을 열기만 해도 세션 탈취](security/exchange-owa-xss-zero-day-2026-12.md)
 - [F5 BIG-IP APM RCE와 AI Guardrails SSRF 실제 악용](security/f5-big-ip-apm-ai-guardrails-exploited-2026-12.md)
 - [미국 17개 주 실업수당 시스템 동시 공격 (2026-12)](security/us-state-unemployment-systems-attacks-2026-12.md)
+- [Vite 개발 서버 RCE (CVE-2026-140097) 실제 악용](security/vite-dev-server-rce-cve-2026-140097.md)
+- [orjson의 패치되지 않은 치명적 취약점과 대안 (meteorjson 등)](security/orjson-unpatched-critical-flaws.md)
+- [PostHog 침해 사고 (2026-12): 평문 AI API 키 329개 유출](security/posthog-breach-ai-provider-keys-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
