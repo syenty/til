@@ -32,6 +32,8 @@
 - [Vite 개발 서버 RCE (CVE-2026-140097) 실제 악용](security/vite-dev-server-rce-cve-2026-140097.md)
 - [orjson의 패치되지 않은 치명적 취약점과 대안 (meteorjson 등)](security/orjson-unpatched-critical-flaws.md)
 - [PostHog 침해 사고 (2026-12): 평문 AI API 키 329개 유출](security/posthog-breach-ai-provider-keys-2026-12.md)
+- [NemesIIS 후속: AI 공격 프레임워크 ARTEX의 대량 악용과 IIS 제로데이 CVE-2026-105519](security/nemesiis-artex-and-iis-cve-2026-105519.md)
+- [테트리스로 AI 해킹 에이전트를 붙잡기: Tracebit의 "게임 미끼" 실험](security/game-lures-distract-ai-attack-agents.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -42,3 +44,4 @@
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
 - [AI가 짠 CUDA 커널, 테스트는 통과해도 17개 중 1개는 메모리 안전하지 않다](dev-tools/ai-written-cuda-kernels-unsafe.md)
+- [Discord Phoenix: Electron을 버리고 Rust + GPUI로 다시 만든 클라이언트](dev-tools/discord-phoenix-rust-gpui-client.md)
