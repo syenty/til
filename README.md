@@ -19,6 +19,7 @@
 ### AI Agent
 - [Ovis로 로컬 코딩 에이전트를 밖에서 관리하기](ai-agent/ovis-remote-agent.md)
 - [OpenAI × Mazda: Codex 위의 Astra 에이전트로 자동차 설계하기](ai-agent/openai-mazda-astra-car-design.md)
+- [OpenAI Skydive: 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT](ai-agent/openai-skydive-realtime-computer-use.md)
 
 ### Game AI
 - [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
@@ -45,3 +46,7 @@
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
 - [AI가 짠 CUDA 커널, 테스트는 통과해도 17개 중 1개는 메모리 안전하지 않다](dev-tools/ai-written-cuda-kernels-unsafe.md)
 - [Discord Phoenix: Electron을 버리고 Rust + GPUI로 다시 만든 클라이언트](dev-tools/discord-phoenix-rust-gpui-client.md)
+- [Nvidia nanolize: AI 에이전트로 비대해진 코드베이스를 처음부터 다시 쓰기](dev-tools/nvidia-nanolize-agent-codebase-rewrite.md)
+
+### AI Math
+- [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
