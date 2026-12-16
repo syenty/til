@@ -20,6 +20,7 @@
 - [Ovis로 로컬 코딩 에이전트를 밖에서 관리하기](ai-agent/ovis-remote-agent.md)
 - [OpenAI × Mazda: Codex 위의 Astra 에이전트로 자동차 설계하기](ai-agent/openai-mazda-astra-car-design.md)
 - [OpenAI Skydive: 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT](ai-agent/openai-skydive-realtime-computer-use.md)
+- [Anthropic 사내 에이전트 규모 보고서: 직원 5,300명, 동시 실행 에이전트 43,000개](ai-agent/anthropic-scaling-agents-internal-evidence.md)
 
 ### Game AI
 - [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
@@ -35,6 +36,8 @@
 - [PostHog 침해 사고 (2026-12): 평문 AI API 키 329개 유출](security/posthog-breach-ai-provider-keys-2026-12.md)
 - [NemesIIS 후속: AI 공격 프레임워크 ARTEX의 대량 악용과 IIS 제로데이 CVE-2026-105519](security/nemesiis-artex-and-iis-cve-2026-105519.md)
 - [테트리스로 AI 해킹 에이전트를 붙잡기: Tracebit의 "게임 미끼" 실험](security/game-lures-distract-ai-attack-agents.md)
+- [VMware vCenter 디렉터리 서비스 인증 우회 (CVE-2026-123903) 실제 악용](security/vmware-vcenter-vmdir-auth-bypass-cve-2026-123903.md)
+- [OpenAI "동적 weird machine 프로그래밍": 실행 중에 스스로 적응하는 AI 익스플로잇](security/openai-dynamic-weird-machine-exploits.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
