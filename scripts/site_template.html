@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIL 노트</title>
+<meta name="claude:search" content="개인 TIL(Today I Learned) 노트를 카드로 모아 보는 페이지. 날짜별로 묶인 카드마다 한 줄 요약, 핵심 포인트, 원문 출처 링크와 GitHub 원본 링크가 있고, 분야별 필터와 검색으로 좁혀 볼 수 있다. 하늘색 띠 위에 최신 노트를 보여 주는 뉴스 다이제스트 형태다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--mute:light-dark(#53647a,#9fb0c4);--sky:light-dark(#4fb3e8,#123a5c);--skyink:light-dark(#0b1d33,#eaf4fc);--card:light-dark(#fff,#11233a);--line:light-dark(#dde5ee,#223955);--acc:light-dark(#d95f00,#ff9a4d);--chip:light-dark(#eef4f9,#17304c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+code{font-size:.9em;background:var(--chip);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--sky);color:var(--skyink);padding:36px 0 32px}
+h1{font:600 clamp(32px,6vw,52px)/1.05 Outfit,"Noto Sans KR",sans-serif;margin:0 0 8px}
+.lede{margin:0 0 22px;font-size:17px;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:24px}
+.stats div{font-size:14px}.stats b{display:block;font:600 30px/1.1 Outfit,sans-serif}
+.latest h2{font-size:15px;font-weight:700;margin:0 0 10px}
+.latest .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.mini{background:var(--card);color:var(--ink);border-radius:12px;padding:14px 16px;text-decoration:none;display:block}
+.mini:hover,.mini:focus-visible{outline:2px solid var(--acc)}
+.mini b{display:block;font-size:16px;line-height:1.35;margin:4px 0}
+.mini p{margin:0;font-size:14px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag{font-size:13px;font-weight:500;color:var(--acc)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search]{font:inherit;font-size:16px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);flex:0 1 320px;min-height:44px}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 auto;padding:2px}
+.chips button{flex:none;font:inherit;font-size:14px;border:0;border-radius:99px;padding:0 14px;min-height:40px;background:var(--chip);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{padding:8px 0 60px}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding-top:26px}
+.day h3{margin:0;font:600 20px/1.2 Outfit,sans-serif}
+.day h3 small{display:block;font:400 13px "Noto Sans KR",sans-serif;color:var(--mute)}
+.list{display:grid;gap:12px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;scroll-margin-top:80px}
+article h4{font-size:19px;line-height:1.35;margin:4px 0 8px}
+article .sum{margin:0;font-size:16px}
+details{margin-top:12px}
+summary{cursor:pointer;font-size:14px;font-weight:500;color:var(--mute);min-height:32px;display:flex;align-items:center}
+details h5{font-size:14px;margin:12px 0 4px}
+details ul{margin:0;padding-left:20px;font-size:15px}
+details li{margin:4px 0}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center}
+.links a{font-size:13px;text-decoration:none;background:var(--chip);border-radius:8px;padding:6px 10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.links a:hover{text-decoration:underline}
+.links a.gh{background:none;border:1px solid var(--line);font-weight:500}
+.empty{color:var(--mute);padding:40px 0}
+footer{color:var(--mute);font-size:13px;padding:20px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:700px){.day{grid-template-columns:minmax(0,1fr);gap:8px}input[type=search]{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>TIL 노트</h1>
+    <p class="lede">그때그때 궁금했던 것, 새로 알게 된 것. 요약만 훑고, 궁금하면 원문 출처로 들어가세요.</p>
+    <div class="stats" id="stats"></div>
+    <section class="latest"><h2 id="latestTitle">최신 노트</h2><div class="grid" id="latest"></div></section>
+  </div>
+</header>
+<div class="bar">
+  <div class="wrap">
+    <input type="search" id="q" placeholder="제목·요약 검색" aria-label="노트 검색">
+    <div class="chips" id="chips" role="toolbar" aria-label="분야"></div>
+  </div>
+</div>
+<main class="wrap" id="list"></main>
+<footer class="wrap">원본: <a href="https://github.com/syenty/til">github.com/syenty/til</a> · 노트가 추가될 때마다 자동으로 다시 만들어집니다.</footer>
+<script>
+{
+const NOTES = /*__NOTES__*/[];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WD = ['일','월','화','수','목','금','토'];
+const dayLabel = d => { const [y,m,dd] = d.split('-').map(Number); const w = new Date(y, m-1, dd).getDay(); return [`${m}월 ${dd}일`, `${y} · ${WD[w]}요일`]; };
+const host = u => { try { return new URL(u).hostname.replace(/^www\./,''); } catch { return u; } };
+
+const cats = [...new Map(NOTES.map(n => [n.cat, n.catName])).entries()]
+  .map(([id, name]) => ({id, name, n: NOTES.filter(x => x.cat === id).length}))
+  .sort((a, b) => b.n - a.n);
+const latestDate = NOTES[0]?.date || '';
+
+$('stats').innerHTML = [
+  ['노트', NOTES.length], ['분야', cats.length],
+  ['마지막 업데이트', latestDate ? dayLabel(latestDate)[0] : '-']
+].map(([l, v]) => `<div><b>${esc(v)}</b>${esc(l)}</div>`).join('');
+
+const latest = NOTES.filter(n => n.date === latestDate);
+$('latestTitle').textContent = `최신 노트 · ${latestDate ? dayLabel(latestDate)[0] : ''}`;
+$('latest').innerHTML = latest.map(n => `<a class="mini" href="#${esc(n.id)}" data-id="${esc(n.id)}">
+  <span class="tag">${esc(n.catName)}</span><b>${esc(n.title)}</b><p>${esc(n.summaryText)}</p></a>`).join('');
+
+let cat = 'all', q = '';
+const route = () => { const h = decodeURIComponent(location.hash.slice(1)); if (cats.some(c => c.id === h)) cat = h; };
+
+function chips() {
+  $('chips').innerHTML = [{id: 'all', name: '전체', n: NOTES.length}, ...cats]
+    .map(c => `<button type="button" data-c="${esc(c.id)}" aria-pressed="${c.id === cat}">${esc(c.name)} ${c.n}</button>`).join('');
+}
+
+const card = n => `<article id="${esc(n.id)}">
+  <span class="tag">${esc(n.catName)}</span>
+  <h4>${esc(n.title)}</h4>
+  <p class="sum">${n.summary}</p>
+  ${n.points.length || n.why.length ? `<details><summary>핵심 포인트 보기</summary>
+    ${n.points.length ? `<h5>핵심 내용</h5><ul>${n.points.map(p => `<li>${p}</li>`).join('')}</ul>` : ''}
+    ${n.why.length ? `<h5>왜 중요한가</h5><ul>${n.why.map(p => `<li>${p}</li>`).join('')}</ul>` : ''}
+  </details>` : ''}
+  <div class="links">
+    ${n.sources.map(s => `<a href="${esc(s.u)}" title="${esc(s.t)}">${esc(host(s.u))}</a>`).join('')}
+    <a class="gh" href="${esc(n.gh)}">GitHub 노트 전체 →</a>
+  </div>
+</article>`;
+
+function render() {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const shown = NOTES.filter(n => (cat === 'all' || n.cat === cat) &&
+    words.every(w => (n.title + ' ' + n.summaryText + ' ' + n.catName).toLowerCase().includes(w)));
+  const days = [...new Set(shown.map(n => n.date))];
+  $('list').innerHTML = days.length ? days.map(d => {
+    const [a, b] = dayLabel(d);
+    return `<section class="day"><h3>${esc(a)}<small>${esc(b)}</small></h3>
+      <div class="list">${shown.filter(n => n.date === d).map(card).join('')}</div></section>`;
+  }).join('') : '<p class="empty">조건에 맞는 노트가 없습니다.</p>';
+}
+
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  cat = b.dataset.c; chips(); render();
+  try { history.replaceState(null, '', cat === 'all' ? location.pathname + location.search : '#' + cat); } catch {}
+});
+$('q').addEventListener('input', e => { q = e.target.value; render(); });
+$('latest').addEventListener('click', e => {
+  const a = e.target.closest('a[data-id]'); if (!a) return;
+  e.preventDefault();
+  cat = 'all'; q = ''; $('q').value = ''; chips(); render();
+  const el = document.getElementById(a.dataset.id);
+  if (el) { el.querySelector('details')?.setAttribute('open', ''); el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+});
+addEventListener('hashchange', () => { route(); chips(); render(); });
+
+route(); chips(); render();
+}
+</script>
+</body>
+</html>
