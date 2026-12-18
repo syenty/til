@@ -48,9 +48,11 @@
 - [VMware vCenter 디렉터리 서비스 인증 우회 (CVE-2026-123903) 실제 악용](security/vmware-vcenter-vmdir-auth-bypass-cve-2026-123903.md)
 - [OpenAI "동적 weird machine 프로그래밍": 실행 중에 스스로 적응하는 AI 익스플로잇](security/openai-dynamic-weird-machine-exploits.md)
 - [IIS2Bleed (CVE-2026-145705): HTTP.sys 메모리 유출이 machineKey 탈취와 RCE로](security/iis2bleed-http-sys-cve-2026-145705.md)
+- [Gemini Titanium: 검증된 방어자에게만 여는 Google의 사이버보안 전용 모델](security/gemini-titanium-cyber-defense-model.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
+- [미국 4개 주, AI 기업 9곳에 "고위험 AI 개발 중단" 소송](ai-law/four-states-sue-ai-companies-high-risk-ai.md)
 
 ### AI Safety
 - [Anthropic 내부 Model 7, "자동화된 AI 연구" 위험 경고선을 넘다](ai-safety/anthropic-model-7-automated-ai-research-threshold.md)
@@ -60,6 +62,7 @@
 - [AI가 짠 CUDA 커널, 테스트는 통과해도 17개 중 1개는 메모리 안전하지 않다](dev-tools/ai-written-cuda-kernels-unsafe.md)
 - [Discord Phoenix: Electron을 버리고 Rust + GPUI로 다시 만든 클라이언트](dev-tools/discord-phoenix-rust-gpui-client.md)
 - [Nvidia nanolize: AI 에이전트로 비대해진 코드베이스를 처음부터 다시 쓰기](dev-tools/nvidia-nanolize-agent-codebase-rewrite.md)
+- [GCPU: AI 에이전트와 도구를 통째로 GPU 메모리 안에서 돌리는 오픈소스 OS](dev-tools/gcpu-ai-agents-inside-gpu.md)
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
