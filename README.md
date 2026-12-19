@@ -49,6 +49,8 @@
 - [OpenAI "동적 weird machine 프로그래밍": 실행 중에 스스로 적응하는 AI 익스플로잇](security/openai-dynamic-weird-machine-exploits.md)
 - [IIS2Bleed (CVE-2026-145705): HTTP.sys 메모리 유출이 machineKey 탈취와 RCE로](security/iis2bleed-http-sys-cve-2026-145705.md)
 - [Gemini Titanium: 검증된 방어자에게만 여는 Google의 사이버보안 전용 모델](security/gemini-titanium-cyber-defense-model.md)
+- [Node.js 26 JSON.parse 메모리 손상 (CVE-2026-143945): try/catch로도 못 막는 RCE](security/nodejs-26-json-parse-rce-cve-2026-143945.md)
+- [Cisco ASA·FTD VPN 웹 서버 RCE (CVE-2026-131524): CVSS 10.0, 실제 악용 중](security/cisco-asa-ftd-vpn-rce-cve-2026-131524.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -66,3 +68,6 @@
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
+
+### AI Model
+- [Mistral 5 Nano·Flash: Nvidia와 함께 사전학습한 오픈 웨이트 MoE](ai-model/mistral-5-nano-flash-open-weights.md)
