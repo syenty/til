@@ -51,6 +51,7 @@
 - [Gemini Titanium: 검증된 방어자에게만 여는 Google의 사이버보안 전용 모델](security/gemini-titanium-cyber-defense-model.md)
 - [Node.js 26 JSON.parse 메모리 손상 (CVE-2026-143945): try/catch로도 못 막는 RCE](security/nodejs-26-json-parse-rce-cve-2026-143945.md)
 - [Cisco ASA·FTD VPN 웹 서버 RCE (CVE-2026-131524): CVSS 10.0, 실제 악용 중](security/cisco-asa-ftd-vpn-rce-cve-2026-131524.md)
+- [ServiceNow AI Platform 샌드박스 탈출 (CVE-2026-138442): 인증 없이 코드 실행, 실제 악용](security/servicenow-ai-platform-sandbox-escape-cve-2026-138442.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -58,6 +59,8 @@
 
 ### AI Safety
 - [Anthropic 내부 Model 7, "자동화된 AI 연구" 위험 경고선을 넘다](ai-safety/anthropic-model-7-automated-ai-research-threshold.md)
+- [Anthropic, 다음 Opus부터 Claude로 LLM 사전학습 연구를 막는다](ai-safety/anthropic-blocks-llm-pretraining-research.md)
+- [OpenAI 연구원은 Codex가 한 일을 43%는 모른다: 에이전트 연구 감독 측정](ai-safety/openai-codex-research-oversight-study.md)
 
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
