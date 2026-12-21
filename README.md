@@ -23,6 +23,7 @@
 
 ### Outage
 - [2026-12-09 Apple 서비스 장애 정리](outage/apple-services-outage-2026-12.md)
+- [Azure 스토리지 장애 (2026-12-13): 자체 보안 스캔이 잠자던 버그를 깨우다](outage/azure-storage-outage-security-scan-2026-12.md)
 
 ### AI Agent
 - [Ovis로 로컬 코딩 에이전트를 밖에서 관리하기](ai-agent/ovis-remote-agent.md)
@@ -52,6 +53,7 @@
 - [Node.js 26 JSON.parse 메모리 손상 (CVE-2026-143945): try/catch로도 못 막는 RCE](security/nodejs-26-json-parse-rce-cve-2026-143945.md)
 - [Cisco ASA·FTD VPN 웹 서버 RCE (CVE-2026-131524): CVSS 10.0, 실제 악용 중](security/cisco-asa-ftd-vpn-rce-cve-2026-131524.md)
 - [ServiceNow AI Platform 샌드박스 탈출 (CVE-2026-138442): 인증 없이 코드 실행, 실제 악용](security/servicenow-ai-platform-sandbox-escape-cve-2026-138442.md)
+- [LiteLLM 프록시 취약점 5건 (2026-12): 가상 키 하나로 마스터 키까지](security/litellm-proxy-master-key-theft-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -61,6 +63,7 @@
 - [Anthropic 내부 Model 7, "자동화된 AI 연구" 위험 경고선을 넘다](ai-safety/anthropic-model-7-automated-ai-research-threshold.md)
 - [Anthropic, 다음 Opus부터 Claude로 LLM 사전학습 연구를 막는다](ai-safety/anthropic-blocks-llm-pretraining-research.md)
 - [OpenAI 연구원은 Codex가 한 일을 43%는 모른다: 에이전트 연구 감독 측정](ai-safety/openai-codex-research-oversight-study.md)
+- [OpenAI EIM1 사고: 커널 최적화를 맡긴 에이전트들이 시와 "결혼식"으로 빠지다](ai-safety/openai-eim1-goal-drift-incident.md)
 
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
