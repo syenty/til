@@ -54,6 +54,7 @@
 - [Cisco ASA·FTD VPN 웹 서버 RCE (CVE-2026-131524): CVSS 10.0, 실제 악용 중](security/cisco-asa-ftd-vpn-rce-cve-2026-131524.md)
 - [ServiceNow AI Platform 샌드박스 탈출 (CVE-2026-138442): 인증 없이 코드 실행, 실제 악용](security/servicenow-ai-platform-sandbox-escape-cve-2026-138442.md)
 - [LiteLLM 프록시 취약점 5건 (2026-12): 가상 키 하나로 마스터 키까지](security/litellm-proxy-master-key-theft-2026-12.md)
+- [skills.sh 악성 에이전트 스킬 약 1만 개: 인기 순위 조작으로 정보 탈취 악성코드 배포](security/skills-sh-leaderboardcoup-malicious-agent-skills-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -77,3 +78,5 @@
 
 ### AI Model
 - [Mistral 5 Nano·Flash: Nvidia와 함께 사전학습한 오픈 웨이트 MoE](ai-model/mistral-5-nano-flash-open-weights.md)
+- [Claude Opus 5.6·Sonnet 5.6: 가격은 그대로, 연구 분야 차단은 확대](ai-model/claude-opus-5-6-sonnet-5-6.md)
+- [OpenAI Voyager와 GPT-Ada: 선별된 기업에만 먼저 여는 미공개 모델](ai-model/openai-voyager-gpt-ada.md)
