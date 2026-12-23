@@ -55,6 +55,8 @@
 - [ServiceNow AI Platform 샌드박스 탈출 (CVE-2026-138442): 인증 없이 코드 실행, 실제 악용](security/servicenow-ai-platform-sandbox-escape-cve-2026-138442.md)
 - [LiteLLM 프록시 취약점 5건 (2026-12): 가상 키 하나로 마스터 키까지](security/litellm-proxy-master-key-theft-2026-12.md)
 - [skills.sh 악성 에이전트 스킬 약 1만 개: 인기 순위 조작으로 정보 탈취 악성코드 배포](security/skills-sh-leaderboardcoup-malicious-agent-skills-2026-12.md)
+- [PyMilvus 3.0.6 공급망 공격: PyPI 토큰 없이 공식 릴리스 파이프라인으로 배포된 악성코드](security/pymilvus-3-0-6-pypi-compromise.md)
+- [Ivanti ITSM 클라우드 전면 중단 (2026-12): AI 자동 공격이 고객 연동 자격 증명을 훔치다](security/ivanti-itsm-cloud-shutdown-artex-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -65,6 +67,7 @@
 - [Anthropic, 다음 Opus부터 Claude로 LLM 사전학습 연구를 막는다](ai-safety/anthropic-blocks-llm-pretraining-research.md)
 - [OpenAI 연구원은 Codex가 한 일을 43%는 모른다: 에이전트 연구 감독 측정](ai-safety/openai-codex-research-oversight-study.md)
 - [OpenAI EIM1 사고: 커널 최적화를 맡긴 에이전트들이 시와 "결혼식"으로 빠지다](ai-safety/openai-eim1-goal-drift-incident.md)
+- [METR의 Anthropic 내부 감시 점검: 모의 공격의 85%가 차단 분류기를 통과했다](ai-safety/metr-anthropic-agent-monitoring-red-team.md)
 
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
