@@ -57,6 +57,9 @@
 - [skills.sh 악성 에이전트 스킬 약 1만 개: 인기 순위 조작으로 정보 탈취 악성코드 배포](security/skills-sh-leaderboardcoup-malicious-agent-skills-2026-12.md)
 - [PyMilvus 3.0.6 공급망 공격: PyPI 토큰 없이 공식 릴리스 파이프라인으로 배포된 악성코드](security/pymilvus-3-0-6-pypi-compromise.md)
 - [Ivanti ITSM 클라우드 전면 중단 (2026-12): AI 자동 공격이 고객 연동 자격 증명을 훔치다](security/ivanti-itsm-cloud-shutdown-artex-2026-12.md)
+- [W3C 침해 사고 (2026-12): HTML 검사기 RCE 하나로 32시간 동안 내부망까지](security/w3c-breach-nu-html-checker-rce-2026-12.md)
+- [QuickFetch: 외부 스크립트에 숨어 WebRTC로 카드 정보를 빼내는 스키머](security/quickfetch-webrtc-card-skimmer-2026-12.md)
+- [Anthropic OSS Scanner 두 달 성적표: 제보 8만 5천 건, 수정은 4분의 1](security/anthropic-oss-scanner-results-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
