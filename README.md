@@ -60,6 +60,9 @@
 - [W3C 침해 사고 (2026-12): HTML 검사기 RCE 하나로 32시간 동안 내부망까지](security/w3c-breach-nu-html-checker-rce-2026-12.md)
 - [QuickFetch: 외부 스크립트에 숨어 WebRTC로 카드 정보를 빼내는 스키머](security/quickfetch-webrtc-card-skimmer-2026-12.md)
 - [Anthropic OSS Scanner 두 달 성적표: 제보 8만 5천 건, 수정은 4분의 1](security/anthropic-oss-scanner-results-2026-12.md)
+- [anacron 백도어 (CVE-2026-159651): 데비안 패키지에 1년간 숨어 있던 루트 실행 코드](security/anacron-debian-backdoor-cve-2026-159651.md)
+- [AirDrop 제로클릭 (CVE-2026-114015): "내 기기"로 위장해 파일을 자동으로 열게 하다](security/airdrop-zero-click-boringssl-cve-2026-114015.md)
+- [ZeroTier 침해 사고 (2026-12): 호스팅 네트워크를 새로 만들라는 권고](security/zerotier-breach-controller-keys-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -78,6 +81,7 @@
 - [Discord Phoenix: Electron을 버리고 Rust + GPUI로 다시 만든 클라이언트](dev-tools/discord-phoenix-rust-gpui-client.md)
 - [Nvidia nanolize: AI 에이전트로 비대해진 코드베이스를 처음부터 다시 쓰기](dev-tools/nvidia-nanolize-agent-codebase-rewrite.md)
 - [GCPU: AI 에이전트와 도구를 통째로 GPU 메모리 안에서 돌리는 오픈소스 OS](dev-tools/gcpu-ai-agents-inside-gpu.md)
+- [Ruby 4.1: 실서비스용 ZJIT, 메모리 16% 절감, Ractor별 GC](dev-tools/ruby-4-1-zjit-ractor-gc.md)
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
