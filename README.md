@@ -63,6 +63,9 @@
 - [anacron 백도어 (CVE-2026-159651): 데비안 패키지에 1년간 숨어 있던 루트 실행 코드](security/anacron-debian-backdoor-cve-2026-159651.md)
 - [AirDrop 제로클릭 (CVE-2026-114015): "내 기기"로 위장해 파일을 자동으로 열게 하다](security/airdrop-zero-click-boringssl-cve-2026-114015.md)
 - [ZeroTier 침해 사고 (2026-12): 호스팅 네트워크를 새로 만들라는 권고](security/zerotier-breach-controller-keys-2026-12.md)
+- [PaperCut NG/MF 제로데이 (2026-12): 패치는 29일, 그때까지는 인터넷에서 떼어 놓기](security/papercut-ng-mf-zero-day-ai-attacks-2026-12.md)
+- [SMB 서명 위조 (CVE-2026-126983): nonce 재사용으로 뚫린 AES-GMAC, Windows는 아직 패치 없음](security/smb-aes-gmac-signing-forgery-cve-2026-126983.md)
+- [Coinbase 크리스마스 도난 사고 (2026-12): 시스템 침입이 아니라 입금 처리 버그](security/coinbase-deposit-bug-exploit-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -74,6 +77,7 @@
 - [OpenAI 연구원은 Codex가 한 일을 43%는 모른다: 에이전트 연구 감독 측정](ai-safety/openai-codex-research-oversight-study.md)
 - [OpenAI EIM1 사고: 커널 최적화를 맡긴 에이전트들이 시와 "결혼식"으로 빠지다](ai-safety/openai-eim1-goal-drift-incident.md)
 - [METR의 Anthropic 내부 감시 점검: 모의 공격의 85%가 차단 분류기를 통과했다](ai-safety/metr-anthropic-agent-monitoring-red-team.md)
+- [Anthropic "속도 제한" 첫 시험: 새 모델 Model 8을 14일간 AI 개발에 쓰지 않기](ai-safety/anthropic-model-8-speed-limit-pilot.md)
 
 ### Dev Tools
 - [Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4 쓰기 (파일럿)](dev-tools/gemini-4-in-third-party-coding-agents.md)
