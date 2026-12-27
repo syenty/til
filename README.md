@@ -24,6 +24,7 @@
 ### Outage
 - [2026-12-09 Apple 서비스 장애 정리](outage/apple-services-outage-2026-12.md)
 - [Azure 스토리지 장애 (2026-12-13): 자체 보안 스캔이 잠자던 버그를 깨우다](outage/azure-storage-outage-security-scan-2026-12.md)
+- [Blackboard 전 세계 중단 (2026-12): 침입을 확인하고 LMS를 통째로 내리다](outage/blackboard-lms-security-shutdown-2026-12.md)
 
 ### AI Agent
 - [Ovis로 로컬 코딩 에이전트를 밖에서 관리하기](ai-agent/ovis-remote-agent.md)
@@ -66,6 +67,7 @@
 - [PaperCut NG/MF 제로데이 (2026-12): 패치는 29일, 그때까지는 인터넷에서 떼어 놓기](security/papercut-ng-mf-zero-day-ai-attacks-2026-12.md)
 - [SMB 서명 위조 (CVE-2026-126983): nonce 재사용으로 뚫린 AES-GMAC, Windows는 아직 패치 없음](security/smb-aes-gmac-signing-forgery-cve-2026-126983.md)
 - [Coinbase 크리스마스 도난 사고 (2026-12): 시스템 침입이 아니라 입금 처리 버그](security/coinbase-deposit-bug-exploit-2026-12.md)
+- [Proxmox VE 콘솔 취약점 (CVE-2026-157312): 컨테이너 콘솔 권한만으로 호스트 root](security/proxmox-ve-console-root-cve-2026-157312.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -89,6 +91,7 @@
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
+- [OpenAI의 BSD 추측 증명: 100만 달러짜리 순위 명제에서 전체 공식까지 엿새](ai-math/openai-bsd-conjecture-full-formula-proof.md)
 
 ### AI Model
 - [Mistral 5 Nano·Flash: Nvidia와 함께 사전학습한 오픈 웨이트 MoE](ai-model/mistral-5-nano-flash-open-weights.md)
