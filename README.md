@@ -68,6 +68,10 @@
 - [SMB 서명 위조 (CVE-2026-126983): nonce 재사용으로 뚫린 AES-GMAC, Windows는 아직 패치 없음](security/smb-aes-gmac-signing-forgery-cve-2026-126983.md)
 - [Coinbase 크리스마스 도난 사고 (2026-12): 시스템 침입이 아니라 입금 처리 버그](security/coinbase-deposit-bug-exploit-2026-12.md)
 - [Proxmox VE 콘솔 취약점 (CVE-2026-157312): 컨테이너 콘솔 권한만으로 호스트 root](security/proxmox-ve-console-root-cve-2026-157312.md)
+- [Ansible Galaxy 침해 사고 (2026-12): 12월 7일 이후 받은 컬렉션은 다시 확인하기](security/ansible-galaxy-breach-2026-12.md)
+- [Mistral Vibe 샌드박스 침입 (2026-11): 고객 통지까지 50일](security/mistral-vibe-sandbox-breach-2026-11.md)
+- [Claude Desktop의 숨은 기기 검사 "Umber Finch": 발견 사흘 만에 제거](security/claude-desktop-umber-finch-device-check-2026-12.md)
+- [Vim 모드라인 취약점 (CVE-2026-160591): 텍스트 파일을 열기만 해도 명령 실행](security/vim-modeline-key-code-cve-2026-160591.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
