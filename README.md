@@ -72,6 +72,9 @@
 - [Mistral Vibe 샌드박스 침입 (2026-11): 고객 통지까지 50일](security/mistral-vibe-sandbox-breach-2026-11.md)
 - [Claude Desktop의 숨은 기기 검사 "Umber Finch": 발견 사흘 만에 제거](security/claude-desktop-umber-finch-device-check-2026-12.md)
 - [Vim 모드라인 취약점 (CVE-2026-160591): 텍스트 파일을 열기만 해도 명령 실행](security/vim-modeline-key-code-cve-2026-160591.md)
+- [Google Gemini 4 코드 유출 (2026-12): 직원 자격 증명 취약점으로 테스트 환경 침입](security/google-gemini-4-code-theft-2026-12.md)
+- [Citrix Endpoint Management 클라우드 침해 (CVE-2026-90436): 한 달 전 경고된 Axis 결함으로 고객 데이터 유출](security/citrix-endpoint-management-cloud-breach-2026-12.md)
+- [ByteDance UI-TARS MCP 서버 (CVE-2026-81735): GitHub에서는 고쳤지만 npm에는 없는 패치](security/bytedance-ui-tars-mcp-server-rce-cve-2026-81735.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -92,6 +95,7 @@
 - [Nvidia nanolize: AI 에이전트로 비대해진 코드베이스를 처음부터 다시 쓰기](dev-tools/nvidia-nanolize-agent-codebase-rewrite.md)
 - [GCPU: AI 에이전트와 도구를 통째로 GPU 메모리 안에서 돌리는 오픈소스 OS](dev-tools/gcpu-ai-agents-inside-gpu.md)
 - [Ruby 4.1: 실서비스용 ZJIT, 메모리 16% 절감, Ractor별 GC](dev-tools/ruby-4-1-zjit-ractor-gc.md)
+- [OpenSSH 10.7: 기본 키가 Ed25519에서 P-384로, AI 때문에 릴리스도 더 자주](dev-tools/openssh-10-7-p384-default-security-fixes.md)
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
