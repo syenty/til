@@ -75,6 +75,10 @@
 - [Google Gemini 4 코드 유출 (2026-12): 직원 자격 증명 취약점으로 테스트 환경 침입](security/google-gemini-4-code-theft-2026-12.md)
 - [Citrix Endpoint Management 클라우드 침해 (CVE-2026-90436): 한 달 전 경고된 Axis 결함으로 고객 데이터 유출](security/citrix-endpoint-management-cloud-breach-2026-12.md)
 - [ByteDance UI-TARS MCP 서버 (CVE-2026-81735): GitHub에서는 고쳤지만 npm에는 없는 패치](security/bytedance-ui-tars-mcp-server-rce-cve-2026-81735.md)
+- [Apache 재단 침해 사고 (2026-12): 공개 데모 서버가 내부망 입구가 되다](security/apache-syncope-demo-breach-2026-12.md)
+- [BunkerBuster (CVE-2026-157642): 쪼갠 IPv6 패킷으로 리눅스 방화벽을 지나가다](security/bunkerbuster-linux-ipv6-firewall-bypass-cve-2026-157642.md)
+- [QEMU 가상머신 탈출 (CVE-2026-137688): 패치해도 VM을 껐다 켜야 끝난다](security/qemu-vhost-net-vm-escape-cve-2026-137688.md)
+- [RPG Stealer: Chrome 업데이트로 위장해 AI 코딩 도구 계정까지 훔치는 macOS 악성코드](security/rpg-stealer-macos-ai-coding-credentials-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
