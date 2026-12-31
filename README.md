@@ -32,6 +32,7 @@
 - [OpenAI Skydive: 화면을 실시간 영상으로 보며 Mac을 조작하는 ChatGPT](ai-agent/openai-skydive-realtime-computer-use.md)
 - [Anthropic 사내 에이전트 규모 보고서: 직원 5,300명, 동시 실행 에이전트 43,000개](ai-agent/anthropic-scaling-agents-internal-evidence.md)
 - [Google Workspace, 외부 AI 에이전트는 2027년 2월부터 MCP·CLI로만](ai-agent/google-workspace-ai-agents-must-use-mcp.md)
+- [코딩 에이전트는 중단된 도구 호출을 잘못 보고한다: 226개 상황 중 144개](ai-agent/coding-agents-misreport-interrupted-tool-calls.md)
 
 ### Game AI
 - [슬레이 더 스파이어 2 AI(SpireNet)는 왜 "소극적인데 잘 깨는가"](game-ai/spirenet-slay-the-spire-2-ai.md)
@@ -79,6 +80,8 @@
 - [BunkerBuster (CVE-2026-157642): 쪼갠 IPv6 패킷으로 리눅스 방화벽을 지나가다](security/bunkerbuster-linux-ipv6-firewall-bypass-cve-2026-157642.md)
 - [QEMU 가상머신 탈출 (CVE-2026-137688): 패치해도 VM을 껐다 켜야 끝난다](security/qemu-vhost-net-vm-escape-cve-2026-137688.md)
 - [RPG Stealer: Chrome 업데이트로 위장해 AI 코딩 도구 계정까지 훔치는 macOS 악성코드](security/rpg-stealer-macos-ai-coding-credentials-2026-12.md)
+- [NIST 암호 전환 일정 개정 (2026-12): P-256·Ed25519는 2027년 말까지, RSA는 2028년 이후 비권장](security/nist-ecc-rsa-transition-schedule-2026-12.md)
+- [GitHub Actions 제어부 취약점 (2026-12): 급히 막느라 러너 배정이 멈췄다](security/github-actions-control-plane-flaw-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
@@ -100,6 +103,7 @@
 - [GCPU: AI 에이전트와 도구를 통째로 GPU 메모리 안에서 돌리는 오픈소스 OS](dev-tools/gcpu-ai-agents-inside-gpu.md)
 - [Ruby 4.1: 실서비스용 ZJIT, 메모리 16% 절감, Ractor별 GC](dev-tools/ruby-4-1-zjit-ractor-gc.md)
 - [OpenSSH 10.7: 기본 키가 Ed25519에서 P-384로, AI 때문에 릴리스도 더 자주](dev-tools/openssh-10-7-p384-default-security-fixes.md)
+- [Ladybird 브라우저 Windows 알파: 크롬 엔진을 쓰지 않는 새 브라우저가 3대 데스크톱 OS로](dev-tools/ladybird-windows-alpha.md)
 
 ### AI Math
 - [OpenAI의 확장 리만 가설 증명 공개와 Lean 검증](ai-math/openai-extended-riemann-hypothesis-lean-proof.md)
