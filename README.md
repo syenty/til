@@ -82,10 +82,14 @@
 - [RPG Stealer: Chrome 업데이트로 위장해 AI 코딩 도구 계정까지 훔치는 macOS 악성코드](security/rpg-stealer-macos-ai-coding-credentials-2026-12.md)
 - [NIST 암호 전환 일정 개정 (2026-12): P-256·Ed25519는 2027년 말까지, RSA는 2028년 이후 비권장](security/nist-ecc-rsa-transition-schedule-2026-12.md)
 - [GitHub Actions 제어부 취약점 (2026-12): 급히 막느라 러너 배정이 멈췄다](security/github-actions-control-plane-flaw-2026-12.md)
+- [ChatGPT 데스크톱 앱의 코드 전송 버그 (2026-12): 학습·분석을 꺼도 Git diff가 올라갔다](security/chatgpt-desktop-codex-git-diff-upload-2026-12.md)
+- [Claude 대화 제목이 사기 탐지 업체 Sift로 전송된 사고: 2년 반 동안 이어졌다](security/claude-chat-titles-shared-with-sift-2026-12.md)
+- [37signals 고객 정보 노출 (2026-12): 경고를 무시한 키 하나가 1년 뒤 계정 75,868개를 열었다](security/37signals-billing-key-exposure-2026-12.md)
 
 ### AI Law
 - [Getty v Stability AI 영국 항소심: 모델 가중치는 "침해 복제물"이 아니다](ai-law/getty-v-stability-uk-appeal-model-weights.md)
 - [미국 4개 주, AI 기업 9곳에 "고위험 AI 개발 중단" 소송](ai-law/four-states-sue-ai-companies-high-risk-ai.md)
+- [뉴욕주 RAISE Act 시행 (2027-01-01): 프런티어 AI 사고는 72시간 안에 신고](ai-law/new-york-raise-act-in-effect-2027-01.md)
 
 ### AI Safety
 - [Anthropic 내부 Model 7, "자동화된 AI 연구" 위험 경고선을 넘다](ai-safety/anthropic-model-7-automated-ai-research-threshold.md)
